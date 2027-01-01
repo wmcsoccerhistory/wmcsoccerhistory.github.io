@@ -7,7 +7,7 @@ var A=document.getElementById('asks');if(A){var q=JSON.parse(A.textContent),a=q[
 var P=[].slice.call(document.querySelectorAll('a[data-big]'));
 if(P.length&&window.HTMLDialogElement){var d=document.createElement('dialog');d.id='box';d.setAttribute('aria-label','Photo');
  d.innerHTML='<img alt=""><div><span class="ctl"><button type="button" class="pv">Previous</button><button type="button" class="nx">Next</button><button type="button" class="cl">Close</button></span><span class="c"></span><a></a></div>';document.body.appendChild(d);
- var c=0,w=!!document.querySelector('.wall'),show=function(k){c=(k+P.length)%P.length;var p=P[c],g=d.querySelector('img');g.src=p.href;g.alt=p.querySelector('img').alt;d.querySelector('.c').textContent='Photo '+(c+1)+' of '+P.length;var l=d.querySelector('a');l.hidden=!w;if(w){l.href=p.dataset.big+'.html';l.textContent='Go to the '+p.dataset.big+' season'}};
+ var c=0,w=!!document.querySelector('.wall'),show=function(k){c=(k+P.length)%P.length;var p=P[c],g=d.querySelector('img');g.src=p.href;g.alt=p.querySelector('img').alt;d.querySelector('.c').textContent='Photo '+(c+1)+' of '+P.length+(p.dataset.by?'. '+p.dataset.by:'');var l=d.querySelector('a');l.hidden=!w;if(w){l.href=p.dataset.big+'.html';l.textContent='Go to the '+p.dataset.big+' season'}};
  P.forEach(function(p,k){p.addEventListener('click',function(e){if(e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();show(k);d.showModal()})});
  if(P.length<2){d.querySelector('.pv').hidden=d.querySelector('.nx').hidden=true}
  d.querySelector('.pv').onclick=function(){show(c-1)};d.querySelector('.nx').onclick=function(){show(c+1)};d.querySelector('.cl').onclick=function(){d.close()};
