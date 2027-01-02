@@ -28,3 +28,5 @@ if(R&&window.LINES){var I=document.getElementById('q'),M=document.getElementById
    return '<p>'+(a?'\u2026':'')+(same?esc(t.slice(a,at))+'<mark>'+esc(t.slice(at,at+T[0].length))+'</mark>'+esc(t.slice(at+T[0].length,b)):esc(t.slice(a,b)))+(b<t.length?'\u2026':'')+'</p>'}).join('')+(L.length>4?'<p class="small">and '+(L.length-4)+' more on this page</p>':'')+'</li>'}).join('')};
  var u=new URLSearchParams(location.search).get('q');if(u){I.value=u}run();I.addEventListener('input',run);document.getElementById('sf').addEventListener('submit',function(e){e.preventDefault();run()})}
 })();
+(function(){var B=[].slice.call(document.querySelectorAll('.tlf button'));if(!B.length)return;document.querySelector('.tlf').hidden=false;
+B.forEach(function(x){x.onclick=function(){B.forEach(function(y){y.setAttribute('aria-pressed',y===x)});[].forEach.call(document.querySelectorAll('.tl li'),function(l){l.hidden=x.dataset.k!=='all'&&l.dataset.k!==x.dataset.k})}})})();
