@@ -39,7 +39,7 @@ aside section{background:#f1f6ef;padding:18px 20px;margin-bottom:20px;font-size:
 @media(max-width:800px){.fig.right{float:none;width:100%;margin:20px 0}.lead{font-size:20px}}
 @media print{.top{display:none}}
 /* ---- Brady's own look, measured on his Google Site 1995 page 1/1/2027: Lora titles, Gentium Basic text, centered banner, glance list, italic headings, indented text, wide gaps ---- */
-nav{background:#2D5A27;padding:10px 28px;gap:2px 15px;border:0;box-shadow:0 2px 0 #2D5A27;position:relative;z-index:2}nav a{font:400 16px Lora,Georgia,serif}nav a:first-child{font:400 18px Lora,Georgia,serif}@media(min-width:1100px){nav{gap:2px 24px;padding:12px 40px}nav a{font-size:17px}nav a:first-child{font-size:21px}}
+nav{background:#2D5A27;padding:10px 28px;gap:2px 15px;border:0;box-shadow:0 2px 0 #2D5A27;position:relative;z-index:2}nav a{font:400 16px Lora,Georgia,serif}nav a:first-child{font:400 18px Lora,Georgia,serif}@media(min-width:760px) and (max-width:1002px){nav a:first-child{flex:0 0 100%}}@media(min-width:1200px){nav{gap:2px 24px;padding:12px 40px}nav a{font-size:17px}nav a:first-child{font-size:21px}}
 h1{font-family:Lora,Georgia,serif;font-weight:400}h2{font:italic 400 28px/1.3 Lora,Georgia,serif;color:#333}h3{font:italic 400 23px/1.3 Lora,Georgia,serif;color:#333}.hero h2,.ask h2{color:#fff}
 .hero.yr{padding:44px 24px 76px;text-align:center}.hero.yr h1{font-size:clamp(44px,8.4vw,86px);line-height:1;margin:0 auto;max-width:10em}
 main.season{display:block;max-width:1000px;padding:40px clamp(24px,6vw,62px) 60px}.glance p{margin:0 0 13px;line-height:1.5}.glance .gh{font-weight:700;color:#333}
